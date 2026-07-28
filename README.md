@@ -135,6 +135,8 @@ SVG Library in C | In this post I will develop a simple C library to create and 
 
 ---
 
+---
+
 ## License
 
 This project is licensed under the **Waefrebeorn Umbrella License v3.0**.
