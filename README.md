@@ -131,3 +131,14 @@ A dummy blockchain implementation in C | Self explanatory | <li>[Part 1](https:/
 A Bigint Calculator | This is a programming exercise I've wanted to do for a long time: an implementation of arbitrary-precision integer ("bigint") arithmetic in C. | [Link](https://www.hanshq.net/bigint.html) | `calculator`
 Zip Files | Write your own ZIP from scratch in C | [Link](https://www.hanshq.net/zip.html) | `compression`
 SVG Library in C | In this post I will develop a simple C library to create and save an SVG (Scalable Vector Graphics) file, complete with a few examples of its use. | [Link](http://www.codedrome.com/svg-library-in-c/) | `graphics`
+
+
+---
+
+## License
+
+This project is licensed under the **Waefrebeorn Umbrella License v3.0**.
+See the [LICENSE](LICENSE) file for the full license text.
+
+The Waefrebeorn Umbrella License is a custom source-available license.
+It is not OSI-approved and not FSF-approved.
